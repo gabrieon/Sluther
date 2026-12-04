@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="images/icon.png" width="128" alt="Wyrm icon">
+  <img src="images/icon.png" width="128" alt="Sluther icon">
 </p>
 
-<h1 align="center">Wyrm for Windows</h1>
+<h1 align="center">Sluther for Windows</h1>
 
 <p align="center">
   The slither game app I've been building, now on your PC.<br>
@@ -19,12 +19,8 @@
 
 ---
 
-Hey! This is the Windows version of Wyrm. Same account, same skins, same
-friends as on your phone or Mac. Log in and your settings follow you.
 
-It runs on the same engine as the phone apps, so it's smooth, high FPS and
-plays on the real slither.io servers. Mouse and keyboard, every key can be
-changed in Settings › Controls.
+
 
 <p align="center">
   <img src="images/skin.png" width="400" alt="Skin page">&nbsp;
