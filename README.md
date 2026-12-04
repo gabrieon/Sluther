@@ -110,4 +110,4 @@ against the public key built into it.
 
 ---
 
-<p align="center">GPL-3.0, see <code>LICENSE</code>. © 2026 OM Rajput</p>
+<p align="center">GPL-3.0, see <code>LICENSE</code>. © 2026</p>
