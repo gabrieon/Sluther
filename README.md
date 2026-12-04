@@ -5,8 +5,7 @@
 <h1 align="center">Sluther for Windows</h1>
 
 <p align="center">
-  The slither game app I've been building, now on your PC.<br>
-  Windows 10 or newer, 64-bit.
+  Sluther for windows 10 and newer
 </p>
 
 <p align="center">
